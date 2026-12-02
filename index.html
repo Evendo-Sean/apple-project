@@ -1,7 +1,6 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Apple</title>
   <style>
     *, *::before, *::after {
@@ -11,9 +10,10 @@
     body {
       margin: 0;
       min-height: 100vh;
+      padding: 16px;
       display: grid;
       place-items: center;
-      overflow: hidden;
+      overflow-x: hidden;
       background:
         radial-gradient(circle at 50% 38%, rgba(255, 232, 198, 0.16), transparent 58%),
         linear-gradient(160deg, #2d2621 0%, #1e1916 55%, #15110f 100%);
@@ -21,6 +21,7 @@
 
     .photo-frame {
       position: relative;
+      width: 940px;
       padding: 20px;
       border-radius: 10px;
       background: linear-gradient(
@@ -54,7 +55,7 @@
 
     .scene {
       position: relative;
-      width: min(92vw, 900px);
+      width: 900px;
       height: 520px;
       display: grid;
       place-items: center;
@@ -69,8 +70,8 @@
 
     .table-assembly {
       position: relative;
-      width: 68%;
-      aspect-ratio: 16 / 10;
+      width: 612px;
+      height: 382px;
       transform: translateY(-28px) rotateX(75deg);
       transform-style: preserve-3d;
     }
@@ -145,33 +146,33 @@
     .leg.back-right {
       z-index: 0;
       top: 28px;
-      height: 210px;
+      height: 195px;
       transform: translateZ(-20px) rotateX(-75deg);
       filter: brightness(0.7);
     }
 
     .leg.back-left {
-      left: 2%;
+      left: 8px;
     }
 
     .leg.back-right {
-      right: 2%;
+      right: 8px;
     }
 
     .leg.front-left,
     .leg.front-right {
       z-index: 3;
-      top: calc(100% + 76px);
-      height: 135px;
+      top: 458px;
+      height: 115px;
       transform: rotateX(-75deg);
     }
 
     .leg.front-left {
-      left: 5%;
+      left: 31px;
     }
 
     .leg.front-right {
-      right: 5%;
+      right: 31px;
     }
 
     .surface {
@@ -183,8 +184,8 @@
 
     .plate-shadow {
       position: absolute;
-      left: 48%;
-      top: 57.5%;
+      left: 294px;
+      top: 220px;
       width: 224px;
       height: 224px;
       border-radius: 50%;
@@ -201,8 +202,8 @@
 
     .plate-group {
       position: absolute;
-      left: 48%;
-      top: 57.5%;
+      left: 294px;
+      top: 220px;
       width: 224px;
       height: 224px;
       transform: translate(-50%, -50%) translateZ(9px);
@@ -211,10 +212,10 @@
 
     .plate-foot {
       position: absolute;
-      left: 18%;
-      top: 22%;
-      width: 64%;
-      height: 64%;
+      left: 40px;
+      top: 49px;
+      width: 143px;
+      height: 143px;
       border-radius: 50%;
       transform: translateZ(-5px);
       background: radial-gradient(
@@ -249,8 +250,8 @@
     }
 
     .plate-well {
-      width: 72%;
-      height: 72%;
+      width: 161px;
+      height: 161px;
       border-radius: 50%;
       background:
         radial-gradient(
@@ -269,10 +270,10 @@
 
     .plate-glaze {
       position: absolute;
-      left: 12%;
-      top: 10%;
-      width: 56%;
-      height: 24%;
+      left: 19px;
+      top: 16px;
+      width: 90px;
+      height: 39px;
       border-radius: 50%;
       transform: rotate(-22deg);
       background: linear-gradient(
@@ -286,8 +287,8 @@
 
     .apple-group {
       position: absolute;
-      left: 48%;
-      top: 75.5%;
+      left: 294px;
+      top: 288px;
       width: 84px;
       height: 84px;
       transform: translate(-50%, -50%) translateZ(9.2px);
@@ -296,8 +297,8 @@
 
     .apple-shadow {
       position: absolute;
-      left: 55%;
-      top: -10%;
+      left: 46px;
+      top: -8px;
       width: 82px;
       height: 30px;
       border-radius: 50%;
@@ -313,8 +314,8 @@
     .apple-shadow::after {
       content: "";
       position: absolute;
-      left: 34%;
-      top: 28%;
+      left: 28px;
+      top: 8px;
       width: 36px;
       height: 11px;
       border-radius: 50%;
@@ -332,7 +333,7 @@
 
     .apple-stem {
       position: absolute;
-      left: 50%;
+      left: 42px;
       top: -13px;
       width: 10px;
       height: 22px;
@@ -352,8 +353,8 @@
 
     .apple-back {
       position: absolute;
-      left: 50%;
-      top: 4px;
+      left: 42px;
+      top: 5px;
       width: 76px;
       height: 67px;
       transform: translateX(-50%) translateY(-4px);
@@ -396,17 +397,17 @@
       pointer-events: none;
     }
 
-    .b1 { left: 6%; top: 8%; width: 16px; height: 50px; transform: rotate(-16deg); background: linear-gradient(180deg, rgba(255, 224, 125, 0.72), rgba(235, 102, 42, 0.35), transparent); }
-    .b2 { left: 16%; top: 5%; width: 18px; height: 56px; transform: rotate(-11deg); background: linear-gradient(180deg, rgba(255, 198, 96, 0.62), rgba(218, 54, 30, 0.35), rgba(85, 6, 8, 0.25)); }
-    .b3 { left: 28%; top: 4%; width: 18px; height: 59px; transform: rotate(-5deg); background: linear-gradient(180deg, rgba(244, 136, 54, 0.48), rgba(196, 32, 20, 0.32), rgba(68, 4, 6, 0.35)); }
-    .b4 { left: 42%; top: 5%; width: 18px; height: 59px; transform: rotate(2deg); background: linear-gradient(180deg, rgba(210, 48, 28, 0.36), rgba(145, 14, 12, 0.38), rgba(48, 2, 4, 0.45)); }
-    .b5 { left: 56%; top: 7%; width: 18px; height: 57px; transform: rotate(9deg); background: linear-gradient(180deg, rgba(175, 26, 18, 0.35), rgba(105, 8, 10, 0.48), rgba(36, 2, 4, 0.58)); }
-    .b6 { left: 69%; top: 12%; width: 19px; height: 53px; transform: rotate(16deg); background: linear-gradient(180deg, rgba(132, 14, 12, 0.38), rgba(68, 4, 6, 0.58), rgba(24, 1, 2, 0.72)); }
+    .b1 { left: 5px; top: 6px; width: 16px; height: 50px; transform: rotate(-16deg); background: linear-gradient(180deg, rgba(255, 224, 125, 0.72), rgba(235, 102, 42, 0.35), transparent); }
+    .b2 { left: 12px; top: 3px; width: 18px; height: 56px; transform: rotate(-11deg); background: linear-gradient(180deg, rgba(255, 198, 96, 0.62), rgba(218, 54, 30, 0.35), rgba(85, 6, 8, 0.25)); }
+    .b3 { left: 22px; top: 3px; width: 18px; height: 59px; transform: rotate(-5deg); background: linear-gradient(180deg, rgba(244, 136, 54, 0.48), rgba(196, 32, 20, 0.32), rgba(68, 4, 6, 0.35)); }
+    .b4 { left: 33px; top: 3px; width: 18px; height: 59px; transform: rotate(2deg); background: linear-gradient(180deg, rgba(210, 48, 28, 0.36), rgba(145, 14, 12, 0.38), rgba(48, 2, 4, 0.45)); }
+    .b5 { left: 44px; top: 5px; width: 18px; height: 57px; transform: rotate(9deg); background: linear-gradient(180deg, rgba(175, 26, 18, 0.35), rgba(105, 8, 10, 0.48), rgba(36, 2, 4, 0.58)); }
+    .b6 { left: 54px; top: 8px; width: 19px; height: 53px; transform: rotate(16deg); background: linear-gradient(180deg, rgba(132, 14, 12, 0.38), rgba(68, 4, 6, 0.58), rgba(24, 1, 2, 0.72)); }
 
     .apple::before {
       content: "";
       position: absolute;
-      left: 26%;
+      left: 20px;
       top: 4px;
       width: 35px;
       height: 15px;
@@ -425,8 +426,8 @@
     .apple::after {
       content: "";
       position: absolute;
-      left: 16%;
-      top: 22%;
+      left: 12px;
+      top: 15px;
       width: 21px;
       height: 16px;
       border-radius: 55% 45% 60% 40%;
